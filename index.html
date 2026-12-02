@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOOD 交換禮物靈感所</title>
+<style>
+:root{--blue:#0756df;--cyan:#16b8d2;--teal:#08c6a0;--green:#47d94c;--yellow:#d6eb18;--ink:#172b3a;--muted:#657783;--line:#dce6ed;--pale:#f2f8fb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:#f7fafc;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif}
+button{font-family:inherit}
+:focus-visible{outline:3px solid #0756df55;outline-offset:2px}
+.wrap{max-width:920px;margin:auto;padding:26px 20px 54px}
+.hero{border-radius:26px;padding:34px;color:#fff;background:linear-gradient(112deg,#0756df 0%,#10b9bf 43%,#08cb83 70%,#d6eb18 115%);position:relative;overflow:hidden;box-shadow:0 14px 36px #0756df20}
+.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff42;border-radius:50%;right:-80px;top:-110px;box-shadow:0 0 0 25px #ffffff10,0 0 0 50px #ffffff0b}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.15em;opacity:.9}.hero h1{font-size:clamp(28px,5vw,43px);line-height:1.18;margin:12px 0 10px;position:relative;z-index:1}.hero p{max-width:620px;line-height:1.8;margin:0;color:#f4ffff;position:relative;z-index:1}.hero .sub{display:inline-flex;margin-top:19px;border:1px solid #ffffff80;background:#ffffff1c;border-radius:30px;padding:7px 13px;font-size:12px;position:relative;z-index:1}
+.panel{background:white;border:1px solid var(--line);border-radius:21px;padding:22px;margin-top:18px;box-shadow:0 6px 20px #163e5810}
+h2{font-size:18px;margin:0 0 7px}.hint{font-size:13px;color:var(--muted);line-height:1.65;margin:0 0 16px}
+.controls{display:grid;grid-template-columns:1fr 190px;gap:12px;align-items:end}.field label{display:block;font-size:13px;font-weight:750;margin:0 0 7px}.field input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:13px;font:inherit;color:var(--ink);background:#fbfdff;outline:none}.field input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #0756df17}
+.currency{position:relative}.currency:before{content:"NT$";position:absolute;left:13px;top:13px;color:var(--muted);font-size:14px}.currency input{padding-left:52px}
+.chip-label{font-size:12px;font-weight:750;color:var(--muted);margin:16px 0 8px}
+.quick{display:flex;gap:8px;flex-wrap:wrap}.quick button{border:1px solid var(--line);background:#f7fbfd;color:#24465b;border-radius:30px;padding:7px 12px;font-size:13px;cursor:pointer;transition:.15s}.quick button:hover{border-color:var(--blue);background:#edf4ff}
+.quick button.active{border-color:var(--blue);background:var(--blue);color:#fff}
+.actions{display:flex;gap:9px;margin-top:18px;flex-wrap:wrap}.primary,.secondary{border:0;border-radius:12px;padding:11px 17px;font-size:14px;font-weight:750;cursor:pointer}.primary{color:white;background:linear-gradient(100deg,var(--blue),var(--teal))}.primary:hover{filter:brightness(1.06)}.secondary{background:#eef4f7;color:#395363}.secondary:hover{background:#e3edf2}
+#results{margin-top:18px}.placeholder{border:1px dashed #cbdbe4;border-radius:16px;padding:22px;text-align:center;color:var(--muted);line-height:1.8;background:#fbfdff}
+.result-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}.result-head h2{margin:0}.count{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.idea{border:1px solid var(--line);border-radius:15px;padding:16px;background:#fff}.idea .eyebrow{font-size:11px;font-weight:800;letter-spacing:.05em;color:var(--blue);margin-bottom:6px}.idea h3{font-size:16px;margin:0 0 6px}.idea p{font-size:13px;line-height:1.7;color:#526875;margin:0}
+.idea ul{list-style:none;margin:11px 0 0;padding:0;border-top:1px solid var(--line)}.idea li{padding:9px 0;border-bottom:1px solid #eef3f6;font-size:13px;line-height:1.65;color:#526875}.idea li:last-child{border-bottom:0;padding-bottom:0}.idea li b{display:block;color:var(--ink);font-size:14px}
+.pick{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:#0756c9;background:#edf4ff;border-radius:20px;padding:4px 10px}
+.budget-note{margin-bottom:13px;border-radius:15px;padding:15px 17px;background:linear-gradient(100deg,#edf4ff,#edfbf6 70%,#f7fbe7);font-size:13px;line-height:1.8}.budget-note strong{color:#0756c9}
+.card-msg{margin-top:13px;border:1px dashed #b9d3e0;border-radius:15px;padding:16px 17px;background:#fbfdff}.card-msg h3{font-size:14px;margin:0 0 8px}.card-msg ul{margin:0;padding-left:18px;font-size:13px;line-height:1.9;color:#526875}
+.suggest{margin-top:14px}.suggest .quick{justify-content:center}
+.disclaimer{margin-top:18px;font-size:12px;line-height:1.8;color:var(--muted);padding:0 3px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#172b3a;color:#fff;padding:10px 18px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:9}.toast.show{opacity:1;transform:translateX(-50%)}
+footer{text-align:center;margin-top:25px;font-size:11px;color:#83929b}
+@media(max-width:640px){.wrap{padding:15px 12px 38px}.hero{padding:26px 21px}.panel{padding:17px}.controls{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.actions button{flex:1}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="hero">
+ <div class="kicker">TVBS GOOD · GIFT IDEAS</div>
+ <h1>交換禮物靈感所 🎁</h1>
+ <p>不管是永續主題交換禮物、朋友聚會，還是辦公室交換禮物，輸入關鍵字與預算，讓選禮靈感幫你開個頭。</p>
+ <span class="sub">一點靈感，讓每份禮物都更有意思</span>
+</header>
+<section class="panel">
+ <h2>先告訴我，你想找什麼？</h2>
+ <p class="hint">可以輸入興趣、使用情境、收禮者特質或主題，例如：咖啡控、露營、療癒、台灣製造、公益、給同事的實用小物。多個關鍵字可用逗號或空格分開。</p>
+ <div class="controls">
+  <div class="field"><label for="keyword">送禮關鍵字</label><input id="keyword" type="search" placeholder="例如：咖啡、露營、植物、療癒……" autocomplete="off"></div>
+  <div class="field"><label for="budget">每份禮物預算</label><div class="currency"><input id="budget" type="number" inputmode="numeric" min="50" max="50000" step="50" value="500"></div></div>
+ </div>
+ <div class="chip-label">常見預算</div>
+ <div class="quick" id="budgetChips" aria-label="常見預算">
+  <button type="button" data-budget="200">NT$200</button><button type="button" data-budget="300">NT$300</button><button type="button" data-budget="500">NT$500</button><button type="button" data-budget="800">NT$800</button><button type="button" data-budget="1000">NT$1,000</button>
+ </div>
+ <div class="chip-label">熱門關鍵字（點一下就會搜尋）</div>
+ <div class="quick" id="keyChips" aria-label="熱門關鍵字">
+  <button type="button" data-key="咖啡">咖啡控</button><button type="button" data-key="露營">露營</button><button type="button" data-key="療癒">療癒系</button><button type="button" data-key="台灣製造">台灣製造</button><button type="button" data-key="公益">公益</button><button type="button" data-key="實用">實用派</button><button type="button" data-key="美食">美食</button><button type="button" data-key="海洋">海洋</button><button type="button" data-key="植物">植物</button>
+ </div>
+ <div class="actions"><button type="button" class="primary" id="find">幫我找靈感 ✨</button><button type="button" class="secondary" id="random">隨機來一個</button><button type="button" class="secondary" id="reset">重新設定</button></div>
+</section>
+<section class="panel" id="output" aria-live="polite">
+ <div class="result-head"><h2>你的選禮靈感</h2></div>
+ <div class="placeholder">輸入一個關鍵字、設定預算，再按下「幫我找靈感」<br>這裡就會出現適合的送禮方向！</div>
+</section>
+<p class="disclaimer">小提醒：以上是選禮方向與搭配靈感，不代表特定商品的即時售價或庫存。實際購買時，建議確認商品品質、來源資訊與是否符合預算；若是永續主題活動，也可以附上一張小卡，說明選禮背後的想法。</p>
+<footer>GOOD 交換禮物靈感所 · Made for thoughtful gifting</footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const catalog=[
+{keys:['咖啡','咖啡控','咖啡豆','手沖','茶','茶飲'],title:'咖啡與茶飲',sustain:'可連結在地小農、友善耕作、可重複使用與公平交易等概念。',ideas:[['咖啡／茶小禮盒','挑選有產地故事的咖啡豆、濾掛包、茶葉或特色飲品。'],['手沖入門組','濾杯、濾紙、分享壺或簡單沖煮配件。'],['風味體驗組','搭配咖啡甜點、茶點或風味筆記小卡。']]},
+{keys:['露營','戶外','登山','野餐'],title:'戶外與露營',sustain:'可從耐用、多用途、減少一次性用品，以及親近自然的角度發想。',ideas:[['戶外實用配件','輕量餐具、折疊收納袋、頭燈或耐用水壺。'],['野餐小組合','野餐墊、保冷袋、可重複使用餐具。'],['戶外舒適用品','快乾毛巾、防曬用品或便攜坐墊。']]},
+{keys:['植物','花','園藝','綠色','盆栽'],title:'植物與自然',sustain:'可連結生物多樣性、友善農業、都市綠化與自然觀察。',ideas:[['好照顧植栽','桌上盆栽、香草植物或附簡易照顧說明的種植組。'],['種子與園藝組','種子包、培養土、園藝小工具。'],['自然系生活選物','植物插畫、自然觀察圖鑑或植物染小物。']]},
+{keys:['療癒','放鬆','香氛','舒壓','睡眠'],title:'療癒與放鬆',sustain:'可選擇成分與來源資訊清楚、包裝簡約或支持小型職人品牌的商品。',ideas:[['香氛與沐浴小物','香氛蠟燭、精油周邊、手工皂或泡澡用品。'],['舒適生活配件','眼罩、暖手小物、柔軟襪品或靠枕。'],['慢下來的體驗','茶包、手帳、拼圖或簡單手作材料包。']]},
+{keys:['台灣製造','台灣製','台灣設計','mit','設計','文創','手作','職人','在地','地方創生'],title:'台灣製造與地方選物',sustain:'支持在地品牌、地方職人與小型生產者，縮短運送距離，讓禮物帶有地方故事。',ideas:[['地方特色選物','地方農產加工品、特色醬料、茶點或伴手禮。'],['職人手作小物','陶器、木作、編織、印花或生活器物。'],['台灣設計商品','具有實用性與設計感的文具、配件或居家用品。']]},
+{keys:['公益','社會公益','弱勢','社福','庇護工場','公益團體'],title:'公益與社會共好',sustain:'可支持社福團體、身心障礙者就業、弱勢培力或公益倡議，讓消費成為支持。',ideas:[['公益團體選物','購買公益組織推出的商品或倡議周邊。'],['庇護工場產品','支持身心障礙者就業的食品、手工皂或生活用品。'],['公益禮盒','選擇有清楚支持對象與公益回饋方式的禮盒。']]},
+{keys:['實用','辦公室','同事','上班','文具','收納'],title:'日常實用派',sustain:'優先考慮耐用、可長期使用、方便維修或減少消耗品的選擇。',ideas:[['辦公桌好物','桌面收納、筆記本、好寫的筆或護眼檯燈。'],['日常補給組','保溫杯、餐具組、環保購物袋或便當配件。'],['提升效率小物','手機支架、充電收納、線材整理或多用途工具。']]},
+{keys:['美食','吃的','零食','甜點','食品','飲食','純素','惜食'],title:'美食與飲食',sustain:'可從在地食材、友善耕作、植物性飲食、惜食與食品來源透明度切入。',ideas:[['特色食品禮盒','在地茶點、果乾、堅果、醬料或地方風味食品。'],['植物性點心','純素餅乾、堅果零食或植物性食品組合。'],['惜食好味道','格外品加工食品、惜食再製點心或即期良品組合。']]},
+{keys:['海洋','海龜','海','海廢','減塑','魚','永續海鮮'],title:'海洋友善生活',sustain:'可連結海洋保育、減塑、海廢再生與永續漁業。',ideas:[['海廢再生商品','回收漁網或海洋廢棄物再製的包袋、配件。'],['海洋主題選物','海洋生物插畫、保育團體周邊或海洋圖鑑。'],['減塑生活用品','可重複使用餐具、飲料袋或購物袋。']]},
+{keys:['動物','生態','保育','森林','鳥','蝴蝶','生物多樣性'],title:'自然生態與保育',sustain:'可支持棲地保育、友善農業與自然教育，關注人與其他生命的共存。',ideas:[['保育團體公益商品','支持野生動物或棲地保育的倡議周邊。'],['友善農業產品','友善耕作茶、米、蜂蜜或特色農產。'],['自然觀察小物','植物圖鑑、鳥類觀察手冊或生態插畫商品。']]},
+{keys:['氣候','防災','颱風','高溫','降溫','節能','雨傘','防曬'],title:'氣候韌性與日常防護',sustain:'可從節能、降溫、防災準備與氣候調適等方向發想。',ideas:[['防曬與降溫用品','抗 UV 雨傘、遮陽帽、涼感毛巾或隨身風扇。'],['節能生活用品','省電燈具、保溫保冷用品或節能小物。'],['防災應變配件','手電筒、緊急照明、可充電收音機。']]},
+{keys:['熟齡','長輩','銀髮','友善生活','無障礙','人體工學','便利'],title:'友善生活與通用設計',sustain:'可選擇讓不同年齡、身體狀態與生活需求的人都更容易使用的產品。',ideas:[['好握好操作用品','防滑餐具、好開瓶罐工具或人體工學小物。'],['舒適生活用品','靠墊、護眼檯燈、舒適室內用品。'],['通用設計好物','容易閱讀、開啟、收納與操作的日常用品。']]}
+];
+const $=id=>document.getElementById(id);
+let hasSearched=false, shuffle=0, lastText='';
+
+function budgetAdvice(n){
+ if(n<300)return {label:'小額巧思型',text:'可以用「小物＋心意」取勝：挑一件有特色的實用單品，或把茶點、零食、文具等組成精緻小禮包。'};
+ if(n<600)return {label:'日常好物型',text:'適合挑選一件品質不錯的日用品、特色食品禮盒，或兩至三件有主題的小物組合。'};
+ if(n<1000)return {label:'質感升級型',text:'可以考慮設計品牌商品、較完整的生活用品組、職人作品，或搭配體驗型禮物。'};
+ if(n<2000)return {label:'特色選品型',text:'可挑選耐用設計品、較高品質的居家／戶外用品、地方品牌禮盒，或小型課程體驗。'};
+ return {label:'深度體驗型',text:'可考慮高品質耐用品、特色體驗課程、品牌組合禮盒，或將預算用在有明確理念與製作品質的作品上。'};
+}
+function pickText(n){return n<300?'小巧單品／迷你組合':n<600?'單品或小型禮盒':n<1000?'質感款或完整組合':n<2000?'設計款、職人款或體驗':'高品質耐用品或深度體驗';}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),1800);}
+function syncChips(){
+ const q=$('keyword').value.trim(),n=Number($('budget').value);
+ document.querySelectorAll('#keyChips button').forEach(b=>b.classList.toggle('active',q===b.dataset.key));
+ document.querySelectorAll('#budgetChips button').forEach(b=>b.classList.toggle('active',n===Number(b.dataset.budget)));
+}
+function empty(msg){return '<div class="result-head"><h2>你的選禮靈感</h2></div><div class="placeholder">'+msg+'</div>';}
+
+function render(){
+ syncChips();
+ const q=$('keyword').value.trim(),n=Number($('budget').value);
+ if(!q){hasSearched=false;$('output').innerHTML=empty('先輸入關鍵字，再設定預算，按下「幫我找靈感」吧！<br>沒有想法的話，也可以按「隨機來一個」。');return}
+ if(!Number.isFinite(n)||n<50||n>50000){$('output').innerHTML=empty('請輸入 NT$50 至 NT$50,000 之間的預算。');return}
+ hasSearched=true;
+ const terms=q.toLowerCase().split(/[、,，\s]+/).filter(Boolean);
+ const matches=catalog.map(c=>({...c,score:c.keys.reduce((s,k)=>s+(terms.some(t=>k.toLowerCase().includes(t)||t.includes(k.toLowerCase()))?1:0),0)})).filter(c=>c.score>0).sort((a,b)=>b.score-a.score).slice(0,3);
+ const advice=budgetAdvice(n);
+ let html=`<div class="result-head"><h2>為「${escapeHtml(q)}」找到的靈感</h2><span class="count">預算 NT$${n.toLocaleString('en-US')}／份</span></div>`;
+ html+=`<div class="budget-note"><strong>預算定位｜${advice.label}</strong><br>${advice.text}<br><strong>小技巧：</strong>建議商品本體約占預算 80–90%，保留一點空間給包裝或小卡。</div>`;
+ let text=`【GOOD 交換禮物靈感】關鍵字：${q}｜預算：NT$${n.toLocaleString('en-US')}／份\n${advice.label}：${advice.text}\n`;
+ if(matches.length){
+  html+='<div class="cards">';
+  matches.forEach(c=>{
+   const picked=[0,1].map(i=>c.ideas[(i+shuffle)%c.ideas.length]);
+   html+=`<article class="idea"><div class="eyebrow">推薦方向</div><h3>${c.title}</h3><p>${c.sustain}</p><ul>${picked.map(x=>`<li><b>${x[0]}</b>${x[1]}</li>`).join('')}</ul><span class="pick">這個預算可以挑：${pickText(n)}</span></article>`;
+   text+=`\n● ${c.title}：${picked.map(x=>x[0]).join('、')}`;
+  });
+  html+='</div>';
+ }else{
+  html+=`<div class="placeholder">目前沒有完全對應「${escapeHtml(q)}」的關鍵字，換個簡短的詞試試，或直接點選下面的方向：</div>`;
+  html+='<div class="suggest"><div class="quick">'+['吃的','實用','戶外','放鬆','台灣製造','公益','植物','海洋'].map(k=>`<button type="button" data-key="${k}">${k}</button>`).join('')+'</div></div>';
+  html+=`<div class="cards" style="margin-top:14px"><article class="idea"><div class="eyebrow">通用方向</div><h3>實用生活選物</h3><p>${n<300?'小巧文具、茶點或隨身用品。':n<600?'質感杯具、收納用品或特色食品。':n<1000?'設計生活用品、居家小家電或主題禮盒。':'高品質耐用品、設計選品或體驗型禮物。'}</p></article><article class="idea"><div class="eyebrow">有故事的禮物</div><h3>支持理念與職人</h3><p>選擇在地品牌、公益團體、友善生產者或有清楚產品故事的商品，讓禮物多一層意義。</p></article></div>`;
+  text+='\n● 通用方向：實用生活選物、支持理念與職人的有故事禮物';
+ }
+ html+=`<div class="card-msg"><h3>附上小卡，讓禮物更有意義</h3><ul><li>這份禮物選自「${escapeHtml(q)}」，希望它陪你度過一個溫暖的聖誕節。</li><li>好東西不一定要大，選得用心、用得久，就是最好的永續。</li><li>送你一點小心意，也讓這份心意多支持一點在地、少一點浪費。</li></ul></div>`;
+ html+=`<div class="actions"><button type="button" class="secondary" id="shuffleBtn">換一批點子</button><button type="button" class="secondary" id="copyBtn">複製結果</button></div>`;
+ lastText=text;
+ $('output').innerHTML=html;
+}
+function search(scroll){render();if(scroll&&window.innerWidth<=640)$('output').scrollIntoView({behavior:'smooth',block:'start'});}
+
+$('find').addEventListener('click',()=>{shuffle=0;search(true)});
+$('keyword').addEventListener('keydown',e=>{if(e.key==='Enter'){shuffle=0;search(true)}});
+$('keyword').addEventListener('input',syncChips);
+$('budget').addEventListener('keydown',e=>{if(e.key==='Enter'){search(true)}});
+$('budget').addEventListener('input',()=>{syncChips();if(hasSearched)render()});
+$('keyChips').addEventListener('click',e=>{const b=e.target.closest('[data-key]');if(!b)return;$('keyword').value=b.dataset.key;shuffle=0;search(true)});
+$('budgetChips').addEventListener('click',e=>{const b=e.target.closest('[data-budget]');if(!b)return;$('budget').value=b.dataset.budget;if($('keyword').value.trim())search(false);else syncChips()});
+$('output').addEventListener('click',e=>{
+ const k=e.target.closest('[data-key]');
+ if(k){$('keyword').value=k.dataset.key;shuffle=0;search(false);return}
+ if(e.target.id==='shuffleBtn'){shuffle++;render();return}
+ if(e.target.id==='copyBtn'){
+  const done=()=>toast('已複製，可以貼到群組或文件');
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastText).then(done,()=>toast('複製失敗，請手動選取文字'))}
+  else{const ta=document.createElement('textarea');ta.value=lastText;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(_){toast('複製失敗，請手動選取文字')}ta.remove()}
+ }
+});
+$('random').addEventListener('click',()=>{
+ const pool=document.querySelectorAll('#keyChips button');
+ const b=pool[Math.floor(Math.random()*pool.length)];
+ $('keyword').value=b.dataset.key;shuffle=0;search(true);
+});
+$('reset').addEventListener('click',()=>{hasSearched=false;shuffle=0;$('keyword').value='';$('budget').value=500;syncChips();$('output').innerHTML=empty('輸入關鍵字、設定預算，再開始探索吧！');$('keyword').focus()});
+syncChips();
+</script></body></html>
